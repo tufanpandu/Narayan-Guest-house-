@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.2.3.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Narayan Guest House &amp; Dormitory | Budget Stay in Odisha&lt;/title&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;link href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=1920&amp;q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .scroll-smooth { scroll-behavior: smooth; }
+        .loader {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #ea580c;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Chat Widget Styles */
+        .chat-widget {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+        .chat-toggle {
+            width: 60px;
+            height: 60px;
+            background: #ea580c; /* Orange-600 */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .chat-toggle:hover { transform: scale(1.1); }
+        
+        .chat-window {
+            display: none; 
+            width: 350px;
+            height: 450px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid #e5e7eb;
+            position: absolute;
+            bottom: 70px;
+            right: 0;
+        }
+        
+        .chat-messages {
+            flex: 1;
+            padding: 15px;
+            overflow-y: auto;
+            background: #f9fafb;
+        }
+        .message {
+            margin-bottom: 10px;
+            max-width: 80%;
+            padding: 8px 12px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+        .bot-message {
+            background: #e0e7ff;
+            color: #1e1b4b;
+            align-self: flex-start;
+            border-bottom-left-radius: 2px;
+        }
+        .user-message {
+            background: #ea580c;
+            color: white;
+            align-self: flex-end;
+            margin-left: auto;
+            border-bottom-right-radius: 2px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;bg-gray-50 text-gray-800 scroll-smooth&quot;&gt;
+
+    &lt;!-- Navigation --&gt;
+    &lt;nav class=&quot;bg-white shadow-md fixed w-full z-50 top-0&quot;&gt;
+        &lt;div class=&quot;container mx-auto px-4 py-3 flex justify-between items-center&quot;&gt;
+            &lt;div class=&quot;flex items-center space-x-2&quot;&gt;
+                &lt;i class=&quot;fas fa-hotel text-orange-600 text-2xl&quot;&gt;&lt;/i&gt;
+                &lt;span class=&quot;text-xl font-bold text-gray-800&quot;&gt;Narayan &lt;span class=&quot;text-orange-600&quot;&gt;Guest House&lt;/span&gt;&lt;/span&gt;
+            &lt;/div&gt;
+            
+            &lt;!-- Desktop Menu --&gt;
+            &lt;div class=&quot;hidden md:flex space-x-6 font-medium text-sm lg:text-base&quot;&gt;
+                &lt;a href=&quot;#home&quot; class=&quot;hover:text-orange-600 transition&quot;&gt;Home&lt;/a&gt;
+                &lt;a href=&quot;#rooms&quot; class=&quot;hover:text-orange-600 transition&quot;&gt;Rooms&lt;/a&gt;
+                &lt;a href=&quot;#attractions&quot; class=&quot;hover:text-orange-600 transition&quot;&gt;Attractions&lt;/a&gt;
+                &lt;a href=&quot;#ai-planner&quot; class=&quot;hover:text-orange-600 transition text-purple-600&quot;&gt;&lt;i class=&quot;fas fa-magic mr-1&quot;&gt;&lt;/i&gt;AI Planner&lt;/a&gt;
+                &lt;a href=&quot;#location&quot; class=&quot;hover:text-orange-600 transition&quot;&gt;Location&lt;/a&gt;
+                &lt;a href=&quot;#contact&quot; class=&quot;hover:text-orange-600 transition&quot;&gt;Contact&lt;/a&gt;
+            &lt;/div&gt;
+
+            &lt;!-- Mobile Menu Button --&gt;
+            &lt;button id=&quot;mobile-menu-btn&quot; class=&quot;md:hidden text-gray-600 focus:outline-none&quot;&gt;
+                &lt;i class=&quot;fas fa-bars text-2xl&quot;&gt;&lt;/i&gt;
+            &lt;/button&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Mobile Menu Dropdown --&gt;
+        &lt;div id=&quot;mobile-menu&quot; class=&quot;hidden md:hidden bg-white border-t top-16 absolute w-full shadow-lg&quot;&gt;
+            &lt;a href=&quot;#home&quot; class=&quot;block py-3 px-4 hover:bg-orange-50 border-b&quot;&gt;Home&lt;/a&gt;
+            &lt;a href=&quot;#rooms&quot; class=&quot;block py-3 px-4 hover:bg-orange-50 border-b&quot;&gt;Rooms &amp; Price&lt;/a&gt;
+            &lt;a href=&quot;#attractions&quot; class=&quot;block py-3 px-4 hover:bg-orange-50 border-b&quot;&gt;Nearby Places&lt;/a&gt;
+            &lt;a href=&quot;#ai-planner&quot; class=&quot;block py-3 px-4 hover:bg-purple-50 text-purple-600 font-bold border-b&quot;&gt;AI Trip Planner&lt;/a&gt;
+            &lt;a href=&quot;#location&quot; class=&quot;block py-3 px-4 hover:bg-orange-50 border-b&quot;&gt;Location&lt;/a&gt;
+            &lt;a href=&quot;#contact&quot; class=&quot;block py-3 px-4 hover:bg-orange-50&quot;&gt;Contact&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+
+    &lt;!-- Hero Section --&gt;
+    &lt;section id=&quot;home&quot; class=&quot;hero-bg h-screen flex items-center justify-center text-center px-4 pt-16&quot;&gt;
+        &lt;div class=&quot;max-w-3xl text-white&quot;&gt;
+            &lt;h1 class=&quot;text-4xl md:text-6xl font-bold mb-6&quot;&gt;Welcome to Narayan Guest House&lt;/h1&gt;
+            &lt;p class=&quot;text-lg md:text-xl mb-8 text-gray-200&quot;&gt;Affordable luxury &amp; comfortable dormitory stays in the heart of Odisha. Perfect for tourists, pilgrims, and students.&lt;/p&gt;
+            &lt;div class=&quot;flex flex-col sm:flex-row justify-center gap-4&quot;&gt;
+                &lt;a href=&quot;#rooms&quot; class=&quot;bg-orange-600 hover:bg-orange-700 text-white px-8 py-3 rounded-full font-semibold transition shadow-lg&quot;&gt;View Rooms&lt;/a&gt;
+                &lt;a href=&quot;#contact&quot; class=&quot;bg-white hover:bg-gray-100 text-orange-600 px-8 py-3 rounded-full font-semibold transition shadow-lg&quot;&gt;Book Now&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Amenities Bar --&gt;
+    &lt;section class=&quot;py-8 bg-white shadow-sm&quot;&gt;
+        &lt;div class=&quot;container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center&quot;&gt;
+            &lt;div class=&quot;flex flex-col items-center p-4 border rounded-lg hover:shadow-md transition&quot;&gt;
+                &lt;i class=&quot;fas fa-wifi text-orange-500 text-3xl mb-2&quot;&gt;&lt;/i&gt;
+                &lt;span class=&quot;font-medium&quot;&gt;Free High-Speed Wi-Fi&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;flex flex-col items-center p-4 border rounded-lg hover:shadow-md transition&quot;&gt;
+                &lt;i class=&quot;fas fa-snowflake text-blue-500 text-3xl mb-2&quot;&gt;&lt;/i&gt;
+                &lt;span class=&quot;font-medium&quot;&gt;AC &amp; Non-AC Rooms&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;flex flex-col items-center p-4 border rounded-lg hover:shadow-md transition&quot;&gt;
+                &lt;i class=&quot;fas fa-clock text-green-500 text-3xl mb-2&quot;&gt;&lt;/i&gt;
+                &lt;span class=&quot;font-medium&quot;&gt;24/7 Check-in&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;flex flex-col items-center p-4 border rounded-lg hover:shadow-md transition&quot;&gt;
+                &lt;i class=&quot;fas fa-shield-alt text-red-500 text-3xl mb-2&quot;&gt;&lt;/i&gt;
+                &lt;span class=&quot;font-medium&quot;&gt;Secure CCTV&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Rooms and Pricing Section --&gt;
+    &lt;section id=&quot;rooms&quot; class=&quot;py-16 bg-gray-50&quot;&gt;
+        &lt;div class=&quot;container mx-auto px-4&quot;&gt;
+            &lt;div class=&quot;text-center mb-12&quot;&gt;
+                &lt;h2 class=&quot;text-3xl font-bold text-gray-800&quot;&gt;Our Rooms &amp; Tariff&lt;/h2&gt;
+                &lt;p class=&quot;text-gray-600 mt-2&quot;&gt;Choose the perfect stay for your budget.&lt;/p&gt;
+                &lt;div class=&quot;mt-4 inline-block bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-semibold&quot;&gt;
+                    &lt;i class=&quot;fas fa-user-graduate mr-1&quot;&gt;&lt;/i&gt; Special 10% discount on monthly rates
+                &lt;/div&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;grid grid-cols-1 md:grid-cols-3 gap-8&quot;&gt;
+                &lt;!-- Room Card 1: Dormitory --&gt;
+                &lt;div class=&quot;bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-1 transition duration-300&quot;&gt;
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&quot; alt=&quot;Dormitory&quot; class=&quot;w-full h-48 object-cover&quot;&gt;
+                    &lt;div class=&quot;p-6&quot;&gt;
+                        &lt;div class=&quot;flex justify-between items-center mb-2&quot;&gt;
+                            &lt;h3 class=&quot;text-xl font-bold&quot;&gt;Dormitory Bed&lt;/h3&gt;
+                            &lt;span class=&quot;bg-green-100 text-green-800 text-xs font-semibold px-2 py-1 rounded&quot;&gt;Budget&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;p class=&quot;text-gray-600 text-sm mb-4&quot;&gt;Clean and secure bunk beds with locker facility. Ideal for students and solo travelers.&lt;/p&gt;
+                        &lt;div class=&quot;flex items-center justify-between mt-4 border-t pt-4&quot;&gt;
+                            &lt;span class=&quot;text-2xl font-bold text-orange-600&quot;&gt;₹300&lt;span class=&quot;text-sm text-gray-500 font-normal&quot;&gt;/night&lt;/span&gt;&lt;/span&gt;
+                            &lt;a href=&quot;#contact&quot; class=&quot;text-orange-600 font-semibold hover:underline&quot;&gt;Book Now&lt;/a&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;!-- Room Card 2: Non-AC Standard --&gt;
+                &lt;div class=&quot;bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-1 transition duration-300&quot;&gt;
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&quot; alt=&quot;Standard Room&quot; class=&quot;w-full h-48 object-cover&quot;&gt;
+                    &lt;div class=&quot;p-6&quot;&gt;
+                        &lt;div class=&quot;flex justify-between items-center mb-2&quot;&gt;
+                            &lt;h3 class=&quot;text-xl font-bold&quot;&gt;Standard Non-AC&lt;/h3&gt;
+                            &lt;span class=&quot;bg-orange-100 text-orange-800 text-xs font-semibold px-2 py-1 rounded&quot;&gt;Popular&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;p class=&quot;text-gray-600 text-sm mb-4&quot;&gt;Spacious room with attached bathroom and fan. Flexible options for individuals or groups.&lt;/p&gt;
+                        
+                        &lt;!-- Updated Pricing Section --&gt;
+                        &lt;div class=&quot;mt-4 border-t pt-4 text-center&quot;&gt;
+                            &lt;div class=&quot;mb-1&quot;&gt;
+                                &lt;span class=&quot;text-2xl font-bold text-orange-600&quot;&gt;₹600 - ₹900&lt;/span&gt;
+                                &lt;span class=&quot;text-sm text-gray-500 font-normal&quot;&gt;/night&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;p class=&quot;text-xs text-gray-500 mb-3 italic&quot;&gt;Price varies based on number of persons (1-3)&lt;/p&gt;
+                            &lt;a href=&quot;#contact&quot; class=&quot;block text-center w-full py-2 rounded bg-orange-50 text-orange-600 font-semibold hover:bg-orange-100 transition&quot;&gt;Book Now&lt;/a&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;!-- Room Card 3: Standard AC (Updated) --&gt;
+                &lt;div class=&quot;bg-white rounded-xl shadow-lg overflow-hidden opacity-75 relative&quot;&gt;
+                    &lt;!-- Overlay for Sold Out --&gt;
+                    &lt;div class=&quot;absolute inset-0 bg-gray-900/10 pointer-events-none z-10&quot;&gt;&lt;/div&gt;
+                    
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&quot; alt=&quot;AC Room&quot; class=&quot;w-full h-48 object-cover grayscale&quot;&gt;
+                    &lt;div class=&quot;p-6 relative z-20&quot;&gt;
+                        &lt;div class=&quot;flex justify-between items-center mb-2&quot;&gt;
+                            &lt;h3 class=&quot;text-xl font-bold text-gray-700&quot;&gt;Standard AC&lt;/h3&gt;
+                            &lt;span class=&quot;bg-red-100 text-red-800 text-xs font-bold px-2 py-1 rounded&quot;&gt;Fully Booked&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;p class=&quot;text-gray-600 text-sm mb-4&quot;&gt;Spacious King-size bed, AC, TV, Geyser, and premium furnishings.&lt;/p&gt;
+                        
+                        &lt;div class=&quot;mt-4 border-t pt-4 text-center&quot;&gt;
+                             &lt;div class=&quot;mb-1&quot;&gt;
+                                &lt;span class=&quot;text-2xl font-bold text-gray-500&quot;&gt;₹1300&lt;/span&gt;
+                                &lt;span class=&quot;text-sm text-gray-400 font-normal&quot;&gt;/night&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;p class=&quot;text-xs text-gray-500 mb-3 italic&quot;&gt;Price varies by occupancy&lt;/p&gt;
+                            &lt;button disabled class=&quot;block text-center w-full py-2 rounded bg-gray-200 text-gray-500 font-semibold cursor-not-allowed&quot;&gt;Not Available&lt;/button&gt;
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Popular Nearby Attractions Section --&gt;
+    &lt;section id=&quot;attractions&quot; class=&quot;py-16 bg-white&quot;&gt;
+        &lt;div class=&quot;container mx-auto px-4&quot;&gt;
+            &lt;div class=&quot;text-center mb-12&quot;&gt;
+                &lt;h2 class=&quot;text-3xl font-bold text-gray-800&quot;&gt;Popular Nearby Attractions&lt;/h2&gt;
+                &lt;p class=&quot;text-gray-600 mt-2&quot;&gt;Explore the scenic beauty of Koraput District, easily accessible from Laxmipur.&lt;/p&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6&quot;&gt;
+                &lt;!-- Attraction 1: Deomali Hill --&gt;
+                &lt;div class=&quot;bg-gray-50 rounded-lg border shadow-sm hover:shadow-md transition group&quot;&gt;
+                    &lt;div class=&quot;overflow-hidden rounded-t-lg h-48&quot;&gt;
+                        &lt;!-- UPDATED IMAGE SOURCE TO LOCAL FILE --&gt;
+                        &lt;img src=&quot;Deomali-Hill.jpg&quot; onerror=&quot;this.src='https://images.unsplash.com/photo-1589136777351-943286c31c7e?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80'&quot; alt=&quot;Deomali Hill&quot; class=&quot;w-full h-full object-cover transition duration-500 group-hover:scale-110&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;p-4&quot;&gt;
+                        &lt;h3 class=&quot;text-lg font-bold text-gray-800&quot;&gt;Deomali Hill&lt;/h3&gt;
+                        &lt;div class=&quot;mt-3 space-y-2 text-sm text-gray-600&quot;&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-mountain w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;Highest Peak in Odisha&lt;/span&gt;&lt;/div&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-road w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;~60 km away&lt;/span&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;a href=&quot;https://www.google.com/maps/search/?api=1&amp;query=Deomali+Hill+Koraput&quot; target=&quot;_blank&quot; class=&quot;block w-full text-center mt-4 bg-orange-100 text-orange-700 py-2 rounded-md hover:bg-orange-200 font-semibold text-sm&quot;&gt;
+                            Get Directions &lt;i class=&quot;fas fa-external-link-alt ml-1&quot;&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;!-- Attraction 2: Gupteshwar Temple --&gt;
+                &lt;div class=&quot;bg-gray-50 rounded-lg border shadow-sm hover:shadow-md transition group&quot;&gt;
+                    &lt;div class=&quot;overflow-hidden rounded-t-lg h-48&quot;&gt;
+                        &lt;img src=&quot;https://images.unsplash.com/photo-1591533138267-948689573d39?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&quot; alt=&quot;Gupteshwar Temple&quot; class=&quot;w-full h-full object-cover transition duration-500 group-hover:scale-110&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;p-4&quot;&gt;
+                        &lt;h3 class=&quot;text-lg font-bold text-gray-800&quot;&gt;Gupteshwar Cave&lt;/h3&gt;
+                        &lt;div class=&quot;mt-3 space-y-2 text-sm text-gray-600&quot;&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-gopuram w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;Famous Shiva Shrine&lt;/span&gt;&lt;/div&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-road w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;~90 km away&lt;/span&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;a href=&quot;https://www.google.com/maps/search/?api=1&amp;query=Gupteshwar+Temple+Odisha&quot; target=&quot;_blank&quot; class=&quot;block w-full text-center mt-4 bg-orange-100 text-orange-700 py-2 rounded-md hover:bg-orange-200 font-semibold text-sm&quot;&gt;
+                            Get Directions &lt;i class=&quot;fas fa-external-link-alt ml-1&quot;&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;!-- Attraction 3: Duduma Waterfall --&gt;
+                &lt;div class=&quot;bg-gray-50 rounded-lg border shadow-sm hover:shadow-md transition group&quot;&gt;
+                    &lt;div class=&quot;overflow-hidden rounded-t-lg h-48&quot;&gt;
+                        &lt;img src=&quot;https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&quot; alt=&quot;Duduma Waterfall&quot; class=&quot;w-full h-full object-cover transition duration-500 group-hover:scale-110&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;p-4&quot;&gt;
+                        &lt;h3 class=&quot;text-lg font-bold text-gray-800&quot;&gt;Duduma Waterfall&lt;/h3&gt;
+                        &lt;div class=&quot;mt-3 space-y-2 text-sm text-gray-600&quot;&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-water w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;175m High Waterfall&lt;/span&gt;&lt;/div&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-road w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;~100 km away&lt;/span&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;a href=&quot;https://www.google.com/maps/search/?api=1&amp;query=Duduma+Waterfall+Koraput&quot; target=&quot;_blank&quot; class=&quot;block w-full text-center mt-4 bg-orange-100 text-orange-700 py-2 rounded-md hover:bg-orange-200 font-semibold text-sm&quot;&gt;
+                            Get Directions &lt;i class=&quot;fas fa-external-link-alt ml-1&quot;&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;!-- Attraction 4: Kolab Dam --&gt;
+                &lt;div class=&quot;bg-gray-50 rounded-lg border shadow-sm hover:shadow-md transition group&quot;&gt;
+                    &lt;div class=&quot;overflow-hidden rounded-t-lg h-48&quot;&gt;
+                        &lt;img src=&quot;https://images.unsplash.com/photo-1583243662687-749cb9141863?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&quot; alt=&quot;Kolab Dam&quot; class=&quot;w-full h-full object-cover transition duration-500 group-hover:scale-110&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;p-4&quot;&gt;
+                        &lt;h3 class=&quot;text-lg font-bold text-gray-800&quot;&gt;Kolab Dam &amp; Park&lt;/h3&gt;
+                        &lt;div class=&quot;mt-3 space-y-2 text-sm text-gray-600&quot;&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-tree w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;Scenic Reservoir&lt;/span&gt;&lt;/div&gt;
+                            &lt;div class=&quot;flex items-center&quot;&gt;&lt;i class=&quot;fas fa-road w-6 text-orange-500&quot;&gt;&lt;/i&gt; &lt;span&gt;~50 km away&lt;/span&gt;&lt;/div&gt;
+                        &lt;/div&gt;
+                        &lt;a href=&quot;https://www.google.com/maps/search/?api=1&amp;query=Kolab+Dam+Koraput&quot; target=&quot;_blank&quot; class=&quot;block w-full text-center mt-4 bg-orange-100 text-orange-700 py-2 rounded-md hover:bg-orange-200 font-semibold text-sm&quot;&gt;
+                            Get Directions &lt;i class=&quot;fas fa-external-link-alt ml-1&quot;&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+
+                &lt;!-- Attraction 5: Sabara Srikhetra --&gt;
+                &lt;div class=&quot;bg-gray-50 rounded-lg border shadow-sm hover:shadow-md transition group&quot;&gt;
+                    &lt;div class=&quot;overflow-hidden rounded-t-lg h-48&quot;&gt;
+                        &lt;img src=&quot;https://images.unsplash.com/photo-1623256268236-8f7054f70d62?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80&quot; alt=&quot;Sabara Srikhetra&quot; class=&quot;w-full h-full object-cover transition duration-500 group-hover:scale-110&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;p-4&quot;&gt;
+                        &lt;h3 class=&quot;text-lg font-bold text-gray-800&quot;&gt;Sabara Srikhetra&lt;/h3&gt;
+                        &lt;div class=&quot;mt-3 space-y-2 text-</pre>
+</body>
+</html>
